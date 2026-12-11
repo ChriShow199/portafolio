@@ -1,61 +1,82 @@
-# Portafolio — Christopher Alejandro Rico Villafaña
+# Portafolios del equipo — Christopher Rico y Leonardo Vázquez
 
-Portafolio web profesional de **Christopher Alejandro Rico Villafaña**, desarrollador backend y estudiante de Ingeniería en Sistemas Computacionales en el Instituto Tecnológico Superior de Irapuato (ITESI).
+Portafolios web profesionales de **Christopher Alejandro Rico Villafaña** y **Leonardo Daniel Vázquez Vega**, estudiantes de Ingeniería en Sistemas Computacionales en el Instituto Tecnológico Superior de Irapuato (ITESI).
 
-Sitio estático (HTML, CSS y JavaScript sin frameworks) publicado con GitHub Pages: **https://chrishow199.github.io/portafolio/**
+Sitio estático (HTML, CSS y JavaScript sin frameworks) publicado con GitHub Pages:
+
+| Página | URL |
+| --- | --- |
+| Portada del equipo | https://chrishow199.github.io/portafolio/ |
+| Christopher Rico | https://chrishow199.github.io/portafolio/christopher/ |
+| Leonardo Vázquez | https://chrishow199.github.io/portafolio/leonardo/ |
+
+La portada muestra una tarjeta por integrante; al elegir una se abre el portafolio de esa persona. Cada portafolio tiene un enlace **← Equipo** para regresar.
 
 ## Capturas
 
+Portada del equipo:
+
 | Escritorio | Móvil |
 | --- | --- |
-| ![Vista de escritorio del inicio del portafolio](docs/capturas/escritorio.webp) | ![Vista móvil del inicio del portafolio](docs/capturas/movil.webp) |
+| ![Portada del equipo en escritorio con las tarjetas de Christopher y Leonardo](docs/capturas/equipo-escritorio.webp) | ![Portada del equipo en móvil](docs/capturas/equipo-movil.webp) |
+
+Portafolio de Christopher:
+
+| Escritorio | Móvil |
+| --- | --- |
+| ![Inicio del portafolio de Christopher en escritorio](docs/capturas/escritorio.webp) | ![Inicio del portafolio de Christopher en móvil](docs/capturas/movil.webp) |
 
 Vista detallada (modal) del proyecto del brazo robótico:
 
 ![Modal con la arquitectura, los retos y los resultados del brazo robótico](docs/capturas/modal-proyecto.webp)
 
-## Secciones
+## Secciones de cada portafolio
 
 1. **Hero**: nombre, especialidad, propuesta de valor y llamados a la acción (CV en PDF, contacto y GitHub).
-2. **Proyectos**: brazo robótico con Bluetooth, Casino Online y monitor de recursos. Cada tarjeta tiene captura, problema resuelto, stack y repositorios, y una vista detallada (modal) con arquitectura, retos técnicos y resultados.
-3. **Stack tecnológico**: habilidades agrupadas por área (lenguajes, web, bases de datos, infraestructura, hardware, herramientas e idiomas), sin barras de porcentaje.
-4. **Trayectoria y formación**: experiencia, formación en el ITESI, proyectos institucionales, concursos y actividades.
-5. **Contacto**: formulario con validación del lado del cliente (abre el correo del visitante con `mailto:`) y enlaces a correo, GitHub y CV.
+2. **Proyectos**: tarjetas con captura, problema resuelto, stack y repositorios, más una vista detallada (modal) con arquitectura, retos técnicos y resultados.
+3. **Stack tecnológico**: habilidades agrupadas por área, sin barras de porcentaje.
+4. **Trayectoria y formación**: experiencia, formación en el ITESI, proyectos institucionales y actividades.
+5. **Contacto**: formulario con validación del lado del cliente (abre el correo del visitante con `mailto:`) y enlaces profesionales.
 
 ## Tecnologías
 
 - HTML5 semántico (`header`, `main`, `section`, `article`, `footer`, `dialog`).
 - CSS3 mobile-first con variables, Grid y Flexbox; respeta `prefers-reduced-motion`.
-- JavaScript sin dependencias: menú móvil, modales con `<dialog>`, validación del formulario y retrato animado.
+- JavaScript sin dependencias: menú móvil, modales con `<dialog>`, validación del formulario y retrato animado. Un solo archivo sirve para las tres páginas.
 - Imágenes en WebP con `srcset` y carga diferida (`loading="lazy"`).
 - GitHub Pages para el despliegue.
-
-Diseño basado en el portafolio de mi compañero de equipo Leonardo Vázquez ([@iLeoVaz23](https://github.com/iLeoVaz23)), con el mismo estilo visual y mi propio contenido.
 
 ## Estructura
 
 ```
 /
-├── index.html          Página principal
+├── index.html              Portada del equipo (una tarjeta por integrante)
+├── christopher/
+│   └── index.html          Portafolio de Christopher
+├── leonardo/
+│   └── index.html          Portafolio de Leonardo
 ├── css/
-│   └── styles.css      Estilos (mobile-first)
+│   └── styles.css          Estilos compartidos (mobile-first)
 ├── js/
-│   └── main.js         Menú, modales, validación del formulario y retrato
+│   └── main.js             Menú, modales, validación del formulario y retrato
 ├── assets/
-│   └── img/            Favicon, monograma, imagen para compartir y capturas de proyectos (WebP)
+│   └── img/
+│       ├── proyectos/      Capturas de los proyectos (WebP, 640 y 1280 px)
+│       └── retratos/       Fotos y monogramas de cada integrante
 ├── docs/
 │   ├── CV_Rico_Villafana_Christopher.pdf
-│   └── capturas/       Capturas usadas en este README
+│   ├── CV_Vazquez_Vega_Leonardo_Daniel.pdf
+│   └── capturas/           Capturas usadas en este README
 └── README.md
 ```
 
 ## Foto de perfil
 
-El retrato del inicio muestra un monograma. Para activar el efecto de escáner que revela una fotografía, guarda una foto cuadrada de al menos 460 × 460 px como `assets/img/perfil.webp`. Si el archivo no existe, se queda solo el monograma.
+El retrato del inicio de cada portafolio primero muestra un boceto y luego un escáner revela la fotografía. Para Christopher, guarda una foto cuadrada de al menos 460 × 460 px como `assets/img/retratos/christopher-foto.webp`; si el archivo no existe, se queda el monograma.
 
 ## Ejecutar en local
 
-No necesita instalación. Abre `index.html` en el navegador o levanta un servidor estático:
+No necesita instalación. Levanta un servidor estático en la raíz del repositorio:
 
 ```bash
 python3 -m http.server 8000
@@ -64,5 +85,4 @@ python3 -m http.server 8000
 
 ## Publicar en GitHub Pages
 
-1. En **Settings → Pages**, elige **Deploy from a branch**, la rama `main` y la carpeta `/ (root)`.
-2. El sitio queda en `https://chrishow199.github.io/portafolio/`.
+En **Settings → Pages** del repositorio, elige **Deploy from a branch**, la rama `main` y la carpeta `/ (root)`.
