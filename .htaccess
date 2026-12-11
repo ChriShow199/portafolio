@@ -1,0 +1,22 @@
+# Configuración para servidores Apache/LiteSpeed (Hostinger).
+# GitHub Pages ignora este archivo.
+
+# Tipos de archivo correctos para que el navegador aplique estilos, scripts e imágenes
+AddType text/css .css
+AddType application/javascript .js
+AddType image/webp .webp
+AddType image/svg+xml .svg
+AddType application/pdf .pdf
+AddDefaultCharset UTF-8
+AddCharset UTF-8 .css .js .html
+
+# /christopher -> /christopher/ (así las rutas ../css/ funcionan)
+DirectorySlash On
+DirectoryIndex index.html
+
+# Que el navegador revise si hay una versión nueva de HTML, CSS y JS
+<IfModule mod_headers.c>
+  <FilesMatch "\.(html|css|js)$">
+    Header set Cache-Control "no-cache"
+  </FilesMatch>
+</IfModule>
