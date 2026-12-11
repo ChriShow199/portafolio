@@ -11,14 +11,14 @@
   <meta property="og:locale" content="es_MX">
   <meta property="og:title" content="Christopher Rico | Desarrollador Backend">
   <meta property="og:description" content="Servicios y APIs en PHP con MySQL/MariaDB y Docker, interfaces en React y control de hardware con microcontroladores.">
-  <meta property="og:image" content="assets/img/og-portada.jpg">
+  <meta property="og:image" content="../assets/img/og-christopher.jpg">
   <meta name="twitter:card" content="summary_large_image">
-  <link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&display=swap">
-  <link rel="stylesheet" href="css/styles.css">
-  <script src="js/main.js" defer></script>
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js" defer></script>
 </head>
 <body>
   <a class="skip-link" href="#contenido">Saltar al contenido</a>
@@ -28,6 +28,7 @@
       <a href="#inicio" class="nav__logo" aria-label="Inicio">CR</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
       <ul class="nav__menu" id="menu">
+        <li><a href="../" class="nav__team">← Equipo</a></li>
         <li><a href="#proyectos">Proyectos</a></li>        <li><a href="#stack">Stack</a></li>        <li><a href="#trayectoria">Trayectoria</a></li>        <li><a href="#contacto">Contacto</a></li>      </ul>
     </nav>
   </header>
@@ -51,10 +52,10 @@
       <div class="hero__inner">
       <figure class="portrait" id="retrato">
         <button class="portrait__frame" type="button" aria-pressed="false" aria-label="Cambiar entre mi foto y mi monograma">
-          <img class="portrait__sketch" src="assets/img/avatar.webp" width="460" height="460" decoding="async"
+          <img class="portrait__sketch" src="../assets/img/retratos/christopher-monograma.webp" width="460" height="460" decoding="async"
                alt="Monograma CR dibujado sobre papel cuadriculado con la etiqueta backend.">
-          <!-- Coloca tu fotografía cuadrada en assets/img/perfil.webp (mínimo 460 × 460 px) para activar el efecto de escáner -->
-          <img class="portrait__photo" src="assets/img/perfil.webp" width="460" height="460" decoding="async"
+          <!-- Coloca tu fotografía cuadrada en assets/img/retratos/christopher-foto.webp (mínimo 460 × 460 px) para activar el efecto de escáner -->
+          <img class="portrait__photo" src="../assets/img/retratos/christopher-foto.webp" width="460" height="460" decoding="async"
                alt="Fotografía de Christopher Alejandro Rico Villafaña.">
           <span class="portrait__scan" aria-hidden="true"></span>
         </button>
@@ -69,7 +70,7 @@
         <p class="hero__role">Desarrollador Backend · Ingeniería en Sistemas Computacionales</p>
         <p class="hero__value">Construyo servicios y APIs en PHP con MySQL/MariaDB y Docker, y los conecto con interfaces en React o con hardware programado desde cero.</p>
         <div class="hero__actions">
-          <a class="btn btn--primary" href="docs/CV_Rico_Villafana_Christopher.pdf" download>Descargar CV (PDF)</a>
+          <a class="btn btn--primary" href="../docs/CV_Rico_Villafana_Christopher.pdf" download>Descargar CV (PDF)</a>
           <a class="btn btn--light" href="#contacto">Contactar</a>
           <a class="btn btn--dark" href="https://github.com/ChriShow199" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
@@ -87,8 +88,8 @@
         <div class="projects">
           <article class="project" aria-labelledby="p-brazo">
           <figure class="project__media">
-            <img src="assets/img/proyectos/brazo-robotico-640.webp"
-                 srcset="assets/img/proyectos/brazo-robotico-640.webp 640w, assets/img/proyectos/brazo-robotico-1280.webp 1280w"
+            <img src="../assets/img/proyectos/brazo-robotico-640.webp"
+                 srcset="../assets/img/proyectos/brazo-robotico-640.webp 640w, ../assets/img/proyectos/brazo-robotico-1280.webp 1280w"
                  sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
                  width="1280" height="720" loading="lazy" decoding="async"
                  alt="Brazo robótico de color naranja y blanco sobre una mesa, con la pinza junto a cuatro piezas de espuma que debe mover.">
@@ -107,8 +108,8 @@
           </article>
           <article class="project" aria-labelledby="p-casino">
           <figure class="project__media">
-            <img src="assets/img/proyectos/casino-online-640.webp"
-                 srcset="assets/img/proyectos/casino-online-640.webp 640w, assets/img/proyectos/casino-online-1280.webp 1280w"
+            <img src="../assets/img/proyectos/casino-online-640.webp"
+                 srcset="../assets/img/proyectos/casino-online-640.webp 640w, ../assets/img/proyectos/casino-online-1280.webp 1280w"
                  sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
                  width="1280" height="720" loading="lazy" decoding="async"
                  alt="Captura del lobby de Casino Online con las tarjetas de Billar, Blackjack, Póker y Ruleta, y el saldo de créditos del jugador.">
@@ -128,8 +129,8 @@
           </article>
           <article class="project" aria-labelledby="p-monitor">
           <figure class="project__media">
-            <img src="assets/img/proyectos/monitor-recursos-640.webp"
-                 srcset="assets/img/proyectos/monitor-recursos-640.webp 640w, assets/img/proyectos/monitor-recursos-1280.webp 1280w"
+            <img src="../assets/img/proyectos/monitor-recursos-640.webp"
+                 srcset="../assets/img/proyectos/monitor-recursos-640.webp 640w, ../assets/img/proyectos/monitor-recursos-1280.webp 1280w"
                  sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
                  width="1280" height="720" loading="lazy" decoding="async"
                  alt="Captura del Administrador de Tareas: tabla de uso de CPU, memoria, GPU y disco, botones para graficar cada recurso y una gráfica en tiempo real.">
@@ -159,8 +160,8 @@
             </header>
             <p class="modal__role">Mi rol: armé el brazo, programé el microcontrolador PIC y desarrollé el simulador en Python.</p>
             <figure class="modal__figure">
-              <img src="assets/img/proyectos/brazo-simulador-640.webp"
-                   srcset="assets/img/proyectos/brazo-simulador-640.webp 640w, assets/img/proyectos/brazo-simulador-1280.webp 1280w"
+              <img src="../assets/img/proyectos/brazo-simulador-640.webp"
+                   srcset="../assets/img/proyectos/brazo-simulador-640.webp 640w, ../assets/img/proyectos/brazo-simulador-1280.webp 1280w"
                    sizes="(min-width: 768px) 720px, 100vw"
                    width="1280" height="720" loading="lazy" decoding="async"
                    alt="Simulador KINEMATIC: tabla de parámetros Denavit-Hartenberg de 6 eslabones, controles deslizantes para cada articulación y el modelo 3D del brazo.">
@@ -379,7 +380,7 @@
               </a>
             </li>
             <li>
-              <a class="contact__link" href="docs/CV_Rico_Villafana_Christopher.pdf" download>
+              <a class="contact__link" href="../docs/CV_Rico_Villafana_Christopher.pdf" download>
                 <span class="contact__icon" aria-hidden="true">CV</span>
                 <span><strong>Currículum</strong>Descargar PDF</span>
               </a>
