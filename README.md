@@ -1,12 +1,13 @@
-# Portafolios del equipo — Christopher Rico y Leonardo Vázquez
+# Portafolios del equipo — Carlos Muñiz, Christopher Rico y Leonardo Vázquez
 
-Portafolios web profesionales de **Christopher Alejandro Rico Villafaña** y **Leonardo Daniel Vázquez Vega**, estudiantes de Ingeniería en Sistemas Computacionales en el Instituto Tecnológico Superior de Irapuato (ITESI).
+Portafolios web profesionales de **Carlos Muñiz**, **Christopher Alejandro Rico Villafaña** y **Leonardo Daniel Vázquez Vega**, estudiantes de Ingeniería en Sistemas Computacionales en el Instituto Tecnológico Superior de Irapuato (ITESI).
 
 Sitio estático (HTML, CSS y JavaScript sin frameworks) publicado con GitHub Pages:
 
 | Página | URL |
 | --- | --- |
 | Portada del equipo | https://chrishow199.github.io/portafolio/ |
+| Carlos Muñiz | https://chrishow199.github.io/portafolio/carlos/ |
 | Christopher Rico | https://chrishow199.github.io/portafolio/christopher/ |
 | Leonardo Vázquez | https://chrishow199.github.io/portafolio/leonardo/ |
 
@@ -18,7 +19,7 @@ Portada del equipo:
 
 | Escritorio | Móvil |
 | --- | --- |
-| ![Portada del equipo en escritorio con las tarjetas de Christopher y Leonardo](docs/capturas/equipo-escritorio.webp) | ![Portada del equipo en móvil](docs/capturas/equipo-movil.webp) |
+| ![Portada del equipo en escritorio con las tarjetas de Carlos, Christopher y Leonardo](docs/capturas/equipo-escritorio.webp) | ![Portada del equipo en móvil](docs/capturas/equipo-movil.webp) |
 
 Portafolio de Christopher:
 
@@ -42,7 +43,7 @@ Vista detallada (modal) del proyecto del brazo robótico:
 
 - HTML5 semántico (`header`, `main`, `section`, `article`, `footer`, `dialog`).
 - CSS3 mobile-first con variables, Grid y Flexbox; respeta `prefers-reduced-motion`.
-- JavaScript sin dependencias: menú móvil, modales con `<dialog>`, validación del formulario y retrato animado. Un solo archivo sirve para las tres páginas.
+- JavaScript sin dependencias: menú móvil, modales con `<dialog>`, validación del formulario y retrato animado. Un solo archivo sirve para todas las páginas.
 - Imágenes en WebP con `srcset` y carga diferida (`loading="lazy"`).
 - GitHub Pages para el despliegue.
 
@@ -51,6 +52,8 @@ Vista detallada (modal) del proyecto del brazo robótico:
 ```
 /
 ├── index.html              Portada del equipo (una tarjeta por integrante)
+├── carlos/
+│   └── index.html          Portafolio de Carlos
 ├── christopher/
 │   └── index.html          Portafolio de Christopher
 ├── leonardo/
@@ -64,6 +67,7 @@ Vista detallada (modal) del proyecto del brazo robótico:
 │       ├── proyectos/      Capturas de los proyectos (WebP, 640 y 1280 px)
 │       └── retratos/       Fotos e imágenes de GitHub de cada integrante
 ├── docs/
+│   ├── CV_Muniz_Carlos.pdf
 │   ├── CV_Rico_Villafana_Christopher.pdf
 │   ├── CV_Vazquez_Vega_Leonardo_Daniel.pdf
 │   └── capturas/           Capturas usadas en este README
@@ -72,7 +76,7 @@ Vista detallada (modal) del proyecto del brazo robótico:
 
 ## Foto de perfil
 
-El retrato del inicio de cada portafolio primero muestra la imagen de perfil de GitHub y, después de dos segundos, un escáner revela la fotografía. Al tocar el retrato se alterna entre las dos. Las imágenes están en `assets/img/retratos/` (`*-github.webp` o `*-boceto.webp` y `*-foto.webp`).
+El retrato del inicio de cada portafolio primero muestra la imagen de perfil de GitHub y, después de dos segundos, un escáner revela la fotografía. Al tocar el retrato se alterna entre las dos. Las imágenes están en `assets/img/retratos/` (`*-github.webp`, `*-boceto.webp` o `*-avatar.svg` y `*-foto.webp`). Carlos todavía no tiene foto: si se agrega `assets/img/retratos/carlos-foto.webp`, el efecto se activa solo.
 
 ## Ejecutar en local
 
