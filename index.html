@@ -28,7 +28,7 @@
       <a href="#inicio" class="nav__logo" aria-label="Inicio">CR</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
       <ul class="nav__menu" id="menu">
-                                      </ul>
+        <li><a href="#proyectos">Proyectos</a></li>                              </ul>
     </nav>
   </header>
 
@@ -74,6 +74,80 @@
           <a class="btn btn--dark" href="https://github.com/ChriShow199" target="_blank" rel="noopener noreferrer">GitHub</a>
         </div>
       </div>
+      </div>
+    </section>
+
+    <section class="section section--brick" id="proyectos" aria-labelledby="proyectos-titulo">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title" id="proyectos-titulo">Proyectos</h2>
+          <p class="section__kicker">// misiones</p>
+        </header>
+        <p class="section__lead">Proyectos escolares y académicos: de un brazo robótico controlado por Bluetooth a aplicaciones web completas.</p>
+        <div class="projects">
+          <article class="project" aria-labelledby="p-brazo">
+          <figure class="project__media">
+            <img src="assets/img/proyectos/brazo-robotico-640.webp"
+                 srcset="assets/img/proyectos/brazo-robotico-640.webp 640w, assets/img/proyectos/brazo-robotico-1280.webp 1280w"
+                 sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
+                 width="1280" height="720" loading="lazy" decoding="async"
+                 alt="Brazo robótico de color naranja y blanco sobre una mesa, con la pinza junto a cuatro piezas de espuma que debe mover.">
+            <figcaption>Foto real del brazo</figcaption>
+          </figure>
+          <div class="project__body">
+            <p class="project__meta"><span class="project__num">01</span> Proyecto escolar · ITESI · 2026</p>
+            <h3 class="project__title" id="p-brazo">Brazo robótico con Bluetooth</h3>
+            <p class="project__problem">Mover objetos de un lugar a otro sin que una persona lo haga a mano. Armé y programé desde cero un brazo con servomotores que se controla de forma inalámbrica, con un simulador de 6 grados de libertad que calcula cada movimiento antes de ejecutarlo.</p>
+            <ul class="badges" aria-label="Stack tecnológico"><li>PIC16F877A</li><li>C (CCS)</li><li>Bluetooth HC-05</li><li>Servomotores</li><li>Python</li><li>Cinemática inversa</li></ul>
+            <div class="project__links">
+              <button class="btn btn--primary btn--sm" type="button" data-open="modal-brazo">Ver detalles</button>
+              <span class="link link--off" title="El código de este proyecto no está publicado">Sin repositorio público</span>
+            </div>
+          </div>
+          </article>
+          <article class="project" aria-labelledby="p-casino">
+          <figure class="project__media">
+            <img src="assets/img/proyectos/casino-online-640.webp"
+                 srcset="assets/img/proyectos/casino-online-640.webp 640w, assets/img/proyectos/casino-online-1280.webp 1280w"
+                 sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
+                 width="1280" height="720" loading="lazy" decoding="async"
+                 alt="Captura del lobby de Casino Online con las tarjetas de Billar, Blackjack, Póker y Ruleta, y el saldo de créditos del jugador.">
+            <figcaption>Captura real con datos de prueba</figcaption>
+          </figure>
+          <div class="project__body">
+            <p class="project__meta"><span class="project__num">02</span> Proyecto académico · Equipo 08</p>
+            <h3 class="project__title" id="p-casino">Casino Online</h3>
+            <p class="project__problem">Casino web con créditos virtuales: 4 juegos (Blackjack, Póker, Ruleta y Billar), billetera e historial para el jugador, y un panel para que el administrador gestione usuarios, apuestas y reportes.</p>
+            <ul class="badges" aria-label="Stack tecnológico"><li>React 19</li><li>Vite</li><li>Tailwind CSS</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>JWT</li><li>Jest</li></ul>
+            <div class="project__links">
+              <button class="btn btn--primary btn--sm" type="button" data-open="modal-casino">Ver detalles</button>
+              <a class="link" href="https://github.com/Casino-Yeah/frontend" target="_blank" rel="noopener noreferrer">Repo frontend</a>
+              <a class="link" href="https://github.com/Casino-Yeah/backend" target="_blank" rel="noopener noreferrer">Repo backend</a>
+            </div>
+          </div>
+          </article>
+          <article class="project" aria-labelledby="p-monitor">
+          <figure class="project__media">
+            <img src="assets/img/proyectos/monitor-recursos-640.webp"
+                 srcset="assets/img/proyectos/monitor-recursos-640.webp 640w, assets/img/proyectos/monitor-recursos-1280.webp 1280w"
+                 sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
+                 width="1280" height="720" loading="lazy" decoding="async"
+                 alt="Captura del Administrador de Tareas: tabla de uso de CPU, memoria, GPU y disco, botones para graficar cada recurso y una gráfica en tiempo real.">
+            <figcaption>Captura real en local</figcaption>
+          </figure>
+          <div class="project__body">
+            <p class="project__meta"><span class="project__num">03</span> Proyecto académico</p>
+            <h3 class="project__title" id="p-monitor">Monitor de recursos</h3>
+            <p class="project__problem">Saber en tiempo real cuánto CPU, memoria, disco y GPU usa un equipo, guardar ese historial y consultarlo por rango de fechas, con usuarios por rol y reportes en PDF.</p>
+            <ul class="badges" aria-label="Stack tecnológico"><li>PHP</li><li>Python</li><li>psutil</li><li>NVML</li><li>MySQL</li><li>React 19</li><li>Recharts</li><li>jsPDF</li></ul>
+            <div class="project__links">
+              <button class="btn btn--primary btn--sm" type="button" data-open="modal-monitor">Ver detalles</button>
+              <a class="link" href="https://github.com/ChriShow199/monitor" target="_blank" rel="noopener noreferrer">Repo frontend</a>
+              <a class="link" href="https://github.com/ChriShow199/backend_monitor" target="_blank" rel="noopener noreferrer">Repo backend</a>
+            </div>
+          </div>
+          </article>
+        </div>
       </div>
     </section>
   </main>
