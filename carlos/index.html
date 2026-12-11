@@ -1,0 +1,416 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Carlos Muñiz | Desarrollador Backend</title>
+  <meta name="description" content="Portafolio de Carlos Muñiz, estudiante de Ingeniería en Sistemas Computacionales (ITESI) enfocado en desarrollo backend con Python, Java y SQL.">
+  <meta name="author" content="Carlos Muñiz">
+  <meta name="theme-color" content="#2a1446">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Carlos Muñiz | Desarrollador Backend">
+  <meta property="og:description" content="APIs REST y bases de datos seguras y bien documentadas con Python, Java y SQL.">
+  <meta property="og:image" content="../assets/img/og-equipo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/img/favicon-carlos.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&display=swap">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#inicio" class="nav__logo" aria-label="Inicio">CM</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <ul class="nav__menu" id="menu">
+        <li><a href="../" class="nav__team">← Equipo</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>        <li><a href="#stack">Stack</a></li>        <li><a href="#trayectoria">Trayectoria</a></li>        <li><a href="#contacto">Contacto</a></li>      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero__sun" aria-hidden="true"></div>
+      <svg class="hero__city" viewBox="0 0 1600 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+        <defs>
+          <symbol id="palmera" viewBox="0 0 90 140">
+            <path d="M46 140 C44 110 42 80 48 46" stroke="#0c0b0a" stroke-width="6" fill="none"/>
+            <path d="M48 46 C30 30 12 34 2 46 C18 38 32 40 48 48Z M48 46 C60 26 78 24 90 32 C74 30 62 36 48 48Z M48 46 C40 22 26 10 12 10 C28 16 38 28 47 47Z M48 46 C56 18 70 8 82 8 C68 16 58 30 49 47Z M48 46 C34 46 22 58 18 72 C28 60 38 52 48 48Z M48 46 C62 48 74 58 78 72 C68 62 58 54 48 48Z" fill="#0c0b0a"/>
+          </symbol>
+        </defs>
+        <path d="M0 400 V289 H82 V110 H153 V129 H213 V246 H288 V247 H388 V183 H440 V273 H518 V154 H613 V300 H665 V266 H767 V118 H820 V294 H884 V180 H933 V116 H1027 V293 H1091 V188 H1190 V240 H1245 V256 H1315 V199 H1374 V188 H1435 V122 H1495 V183 H1574 V209 H1660 V400 Z" fill="#0c0b0a"/>
+        <path d="M9 305h6v9h-6zM43 327h6v9h-6zM26 349h6v9h-6zM9 371h6v9h-6zM91 126h6v9h-6zM108 280h6v9h-6zM108 324h6v9h-6zM108 368h6v9h-6zM162 167h6v9h-6zM196 167h6v9h-6zM196 189h6v9h-6zM179 233h6v9h-6zM179 255h6v9h-6zM179 277h6v9h-6zM196 277h6v9h-6zM196 299h6v9h-6zM196 343h6v9h-6zM222 262h6v9h-6zM256 262h6v9h-6zM239 306h6v9h-6zM256 350h6v9h-6zM222 372h6v9h-6zM239 372h6v9h-6zM365 263h6v9h-6zM314 307h6v9h-6zM314 329h6v9h-6zM414 199h6v9h-6zM397 309h6v9h-6zM466 289h6v9h-6zM500 289h6v9h-6zM449 355h6v9h-6zM449 377h6v9h-6zM483 377h6v9h-6zM561 170h6v9h-6zM595 192h6v9h-6zM544 214h6v9h-6zM544 258h6v9h-6zM561 258h6v9h-6zM595 324h6v9h-6zM578 346h6v9h-6zM725 282h6v9h-6zM725 326h6v9h-6zM742 370h6v9h-6zM793 156h6v9h-6zM776 178h6v9h-6zM776 200h6v9h-6zM793 376h6v9h-6zM829 332h6v9h-6zM829 354h6v9h-6zM863 354h6v9h-6zM829 376h6v9h-6zM893 240h6v9h-6zM893 306h6v9h-6zM942 132h6v9h-6zM993 132h6v9h-6zM1010 132h6v9h-6zM942 154h6v9h-6zM959 154h6v9h-6zM959 176h6v9h-6zM959 198h6v9h-6zM942 220h6v9h-6zM959 220h6v9h-6zM1010 220h6v9h-6zM1010 264h6v9h-6zM959 286h6v9h-6zM959 308h6v9h-6zM993 308h6v9h-6zM1010 330h6v9h-6zM993 374h6v9h-6zM1010 374h6v9h-6zM1053 331h6v9h-6zM1070 375h6v9h-6zM1117 204h6v9h-6zM1100 226h6v9h-6zM1151 226h6v9h-6zM1168 226h6v9h-6zM1134 248h6v9h-6zM1134 292h6v9h-6zM1134 380h6v9h-6zM1216 256h6v9h-6zM1254 294h6v9h-6zM1288 338h6v9h-6zM1254 382h6v9h-6zM1271 382h6v9h-6zM1288 382h6v9h-6zM1341 215h6v9h-6zM1341 325h6v9h-6zM1358 347h6v9h-6zM1383 204h6v9h-6zM1383 248h6v9h-6zM1383 314h6v9h-6zM1478 182h6v9h-6zM1444 226h6v9h-6zM1461 248h6v9h-6zM1461 270h6v9h-6zM1444 314h6v9h-6zM1461 336h6v9h-6zM1478 336h6v9h-6zM1461 358h6v9h-6zM1444 380h6v9h-6zM1461 380h6v9h-6zM1538 375h6v9h-6zM1555 375h6v9h-6zM1617 247h6v9h-6zM1600 291h6v9h-6zM1634 357h6v9h-6zM1583 379h6v9h-6z" fill="#ffcf6b" opacity=".75"/>
+        <use href="#palmera" x="40" y="140" width="160" height="260"/>
+        <use href="#palmera" x="1380" y="170" width="140" height="230"/>
+      </svg>
+      <div class="hero__inner">
+      <figure class="portrait" id="retrato">
+        <button class="portrait__frame" type="button" aria-pressed="false" aria-label="Cambiar entre mi foto y mi imagen de perfil">
+          <img class="portrait__sketch" src="../assets/img/retratos/carlos-avatar.svg" width="460" height="460" decoding="async"
+               alt="Ilustración con las iniciales CM de Carlos Muñiz y la etiqueta backend.">
+          <!-- Para activar el efecto de escáner, guarda una foto cuadrada en assets/img/retratos/carlos-foto.webp (mínimo 460 × 460 px) -->
+          <img class="portrait__photo" src="../assets/img/retratos/carlos-foto.webp" width="460" height="460" decoding="async"
+               alt="Fotografía de Carlos Muñiz.">
+          <span class="portrait__scan" aria-hidden="true"></span>
+        </button>
+        <figcaption class="portrait__caption">
+          <a href="https://github.com/munix248-gif" target="_blank" rel="noopener noreferrer">@munix248-gif</a>
+          <span class="portrait__hint">Toca para cambiar</span>
+        </figcaption>
+      </figure>
+      <div class="hero__content">
+        <p class="hero__tag">Disponible para prácticas y residencia (ago. 2027)</p>
+        <h1 class="hero__name" id="hero-titulo">Carlos <span>Muñiz</span></h1>
+        <p class="hero__role">Desarrollador Backend · Ingeniería en Sistemas Computacionales</p>
+        <p class="hero__value">Diseño APIs REST y bases de datos seguras y bien documentadas con Python, Java y SQL, para que los sistemas de un negocio funcionen sin fallas.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="../docs/CV_Muniz_Carlos.pdf" download>Descargar CV (PDF)</a>
+          <a class="btn btn--light" href="#contacto">Contactar</a>
+          <a class="btn btn--dark" href="https://github.com/munix248-gif" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="section section--brick" id="proyectos" aria-labelledby="proyectos-titulo">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title" id="proyectos-titulo">Proyectos</h2>
+          <p class="section__kicker">// misiones</p>
+        </header>
+        <p class="section__lead">Proyectos académicos, personales y freelance. Los que tienen «Ver detalles» incluyen arquitectura, retos y resultados.</p>
+        <div class="projects">
+          <article class="project" aria-labelledby="p-stockapi">
+          <figure class="project__media">
+            <img src="../assets/img/proyectos/stockapi-640.webp"
+                 srcset="../assets/img/proyectos/stockapi-640.webp 640w, ../assets/img/proyectos/stockapi-800.webp 800w"
+                 sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
+                 width="800" height="500" loading="lazy" decoding="async"
+                 alt="Documentación interactiva de StockAPI mostrando los endpoints de productos, movimientos y autenticación.">
+            <figcaption>Documentación de la API</figcaption>
+          </figure>
+          <div class="project__body">
+            <p class="project__meta"><span class="project__num">01</span> Académico · Equipo de 4 · 2026</p>
+            <h3 class="project__title" id="p-stockapi">StockAPI</h3>
+            <p class="project__problem">API REST para controlar el inventario de un almacén. Sustituye el registro manual en hojas de cálculo con entradas, salidas, alertas de stock bajo y roles de usuario.</p>
+            <ul class="badges" aria-label="Stack tecnológico"><li>Python</li><li>Flask</li><li>PostgreSQL</li><li>SQLAlchemy</li><li>JWT</li><li>Swagger</li></ul>
+            <div class="project__links">
+              <button class="btn btn--primary btn--sm" type="button" data-open="modal-stockapi">Ver detalles</button>
+              <a class="link" href="https://github.com/munix248-gif/stockapi" target="_blank" rel="noopener noreferrer">Repositorio</a>
+              <a class="link" href="https://github.com/munix248-gif/stockapi/blob/main/docs/openapi.yaml" target="_blank" rel="noopener noreferrer">Documentación API</a>
+            </div>
+          </div>
+          </article>
+          <article class="project" aria-labelledby="p-pos">
+          <figure class="project__media">
+            <img src="../assets/img/proyectos/punto-de-venta-640.webp"
+                 srcset="../assets/img/proyectos/punto-de-venta-640.webp 640w, ../assets/img/proyectos/punto-de-venta-800.webp 800w"
+                 sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
+                 width="800" height="500" loading="lazy" decoding="async"
+                 alt="Pantalla de venta del sistema de la papelería La Pluma con carrito de productos y total.">
+            <figcaption>Pantalla de venta</figcaption>
+          </figure>
+          <div class="project__body">
+            <p class="project__meta"><span class="project__num">02</span> Freelance · Individual · 2026</p>
+            <h3 class="project__title" id="p-pos">Punto de venta «La Pluma»</h3>
+            <p class="project__problem">Sistema de ventas e inventario para una papelería de Irapuato. Sustituye el registro en libreta y reduce el corte de caja de 40 a 10 minutos.</p>
+            <ul class="badges" aria-label="Stack tecnológico"><li>Python</li><li>Flask</li><li>Jinja</li><li>MySQL</li><li>HTML/CSS</li></ul>
+            <div class="project__links">
+              <button class="btn btn--primary btn--sm" type="button" data-open="modal-pos">Ver detalles</button>
+              <a class="link" href="https://github.com/munix248-gif/pos-la-pluma" target="_blank" rel="noopener noreferrer">Repositorio</a>
+              <span class="link link--off" title="La demo es privada porque el sistema pertenece al cliente">Demo privada (cliente)</span>
+            </div>
+          </div>
+          </article>
+          <article class="project" aria-labelledby="p-citafacil">
+          <figure class="project__media">
+            <img src="../assets/img/proyectos/citafacil-640.webp"
+                 srcset="../assets/img/proyectos/citafacil-640.webp 640w, ../assets/img/proyectos/citafacil-800.webp 800w"
+                 sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
+                 width="800" height="500" loading="lazy" decoding="async"
+                 alt="Ventana de escritorio de CitaFácil con la agenda semanal de citas de un consultorio.">
+            <figcaption>Agenda semanal</figcaption>
+          </figure>
+          <div class="project__body">
+            <p class="project__meta"><span class="project__num">03</span> Académico · Individual · 2025</p>
+            <h3 class="project__title" id="p-citafacil">CitaFácil</h3>
+            <p class="project__problem">Aplicación de escritorio para un consultorio: registro de pacientes, agenda de citas sin empalmes y reportes en PDF.</p>
+            <ul class="badges" aria-label="Stack tecnológico"><li>Java</li><li>Swing</li><li>JDBC</li><li>MySQL</li></ul>
+            <div class="project__links">
+              <a class="link" href="https://github.com/munix248-gif/citafacil" target="_blank" rel="noopener noreferrer">Repositorio</a>
+            </div>
+          </div>
+          </article>
+          <article class="project" aria-labelledby="p-bot">
+          <figure class="project__media">
+            <img src="../assets/img/proyectos/bot-horarios-640.webp"
+                 srcset="../assets/img/proyectos/bot-horarios-640.webp 640w, ../assets/img/proyectos/bot-horarios-800.webp 800w"
+                 sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
+                 width="800" height="500" loading="lazy" decoding="async"
+                 alt="Conversación con el bot de Telegram que responde el horario y salón de una materia.">
+            <figcaption>Conversación en Telegram</figcaption>
+          </figure>
+          <div class="project__body">
+            <p class="project__meta"><span class="project__num">04</span> Personal · Individual · 2025</p>
+            <h3 class="project__title" id="p-bot">Bot de horarios ITESI</h3>
+            <p class="project__problem">Bot de Telegram que responde en segundos qué clase toca y en qué salón. Lo usan alrededor de 60 compañeros.</p>
+            <ul class="badges" aria-label="Stack tecnológico"><li>Python</li><li>Telegram Bot API</li><li>SQLite</li></ul>
+            <div class="project__links">
+              <a class="link" href="https://github.com/munix248-gif/bot-horarios" target="_blank" rel="noopener noreferrer">Repositorio</a>
+            </div>
+          </div>
+          </article>
+        </div>
+
+        <!-- Vistas detalladas de los proyectos -->
+        <dialog class="modal" id="modal-stockapi" aria-labelledby="modal-stockapi-titulo">
+          <article class="modal__inner">
+            <header class="modal__head">
+              <p class="project__meta">Académico · Equipo de 4 · 2026</p>
+              <h3 class="modal__title" id="modal-stockapi-titulo">StockAPI</h3>
+              <button class="modal__close" type="button" data-close aria-label="Cerrar detalles">✕</button>
+            </header>
+            <p class="modal__role">Mi rol: responsable del backend en un equipo de 4 (base de datos, 20 endpoints, autenticación y documentación).</p>
+            <section class="modal__block">
+              <h4>El problema</h4>
+              <p>El almacén de prácticas del laboratorio registraba entradas y salidas en una hoja de cálculo compartida. Había registros duplicados, nadie sabía quién había movido qué y el stock real casi nunca coincidía con el registrado.</p>
+            </section>
+            <section class="modal__block">
+              <h4>Arquitectura</h4>
+              <ol class="arch"><li><strong>Cliente</strong><span>Web · Postman</span></li><li><strong>Rutas /api/v1</strong><span>Flask + JWT</span></li><li><strong>Servicios</strong><span>Reglas de negocio</span></li><li><strong>PostgreSQL</strong><span>9 tablas vía SQLAlchemy</span></li></ol>
+              <p>Arquitectura en capas: las rutas solo validan y responden, la lógica de negocio vive en los servicios y el acceso a datos en los modelos de SQLAlchemy. La API se documenta con Swagger.</p>
+            </section>
+            <section class="modal__block">
+              <h4>Retos técnicos superados</h4>
+              <ul class="checklist"><li><strong>Stock negativo por peticiones simultáneas.</strong> Dos salidas al mismo tiempo podían dejar existencias en negativo; se resolvió con transacciones y bloqueo de fila (<code>SELECT … FOR UPDATE</code>).</li><li><strong>Permisos por rol.</strong> Un decorador propio valida el JWT y el rol (administrador o almacenista) antes de ejecutar cada ruta.</li><li><strong>Consultas lentas en reportes.</strong> Índices compuestos en <code>movimientos(producto_id, fecha)</code>.</li></ul>
+            </section>
+            <section class="modal__block">
+              <h4>Resultados</h4>
+              <ul class="metrics"><li><strong>20</strong><span>endpoints documentados en Swagger</span></li><li><strong>85 %</strong><span>cobertura de pruebas con pytest</span></li><li><strong>&lt;120 ms</strong><span>tiempo medio de respuesta</span></li><li><strong>0</strong><span>registros duplicados en el piloto de 4 semanas</span></li></ul>
+            </section>
+          </article>
+        </dialog>
+        <dialog class="modal" id="modal-pos" aria-labelledby="modal-pos-titulo">
+          <article class="modal__inner">
+            <header class="modal__head">
+              <p class="project__meta">Freelance · Individual · 2026</p>
+              <h3 class="modal__title" id="modal-pos-titulo">Punto de venta «La Pluma»</h3>
+              <button class="modal__close" type="button" data-close aria-label="Cerrar detalles">✕</button>
+            </header>
+            <p class="modal__role">Proyecto individual para una papelería de Irapuato.</p>
+            <section class="modal__block">
+              <h4>El problema</h4>
+              <p>La papelería anotaba cada venta en una libreta. El corte de caja diario tomaba unos 40 minutos y los productos se agotaban sin aviso.</p>
+            </section>
+            <section class="modal__block">
+              <h4>Arquitectura</h4>
+              <ol class="arch"><li><strong>Navegador</strong><span>Mostrador e impresión de tickets</span></li><li><strong>Flask + Jinja</strong><span>Aplicación monolítica</span></li><li><strong>MySQL</strong><span>Productos y ventas</span></li><li><strong>Respaldo nocturno</strong><span>mysqldump + nube</span></li></ol>
+              <p>Corre en una computadora del mostrador y respalda la base de datos cada noche con una tarea programada.</p>
+            </section>
+            <section class="modal__block">
+              <h4>Retos técnicos superados</h4>
+              <ul class="checklist"><li><strong>Captura rápida.</strong> Búsqueda por código de barras o nombre con resultados al escribir, para no frenar la fila.</li><li><strong>Usuarios sin experiencia técnica.</strong> Interfaz con botones grandes y solo tres pantallas: venta, inventario y corte.</li><li><strong>Pérdida de datos.</strong> Respaldo automático diario con <code>mysqldump</code> y copia en la nube.</li></ul>
+            </section>
+            <section class="modal__block">
+              <h4>Resultados</h4>
+              <ul class="metrics"><li><strong>40 → 10 min</strong><span>tiempo de corte de caja</span></li><li><strong>350</strong><span>productos registrados</span></li><li><strong>3</strong><span>pantallas en total</span></li></ul>
+            </section>
+          </article>
+        </dialog>
+      </div>
+    </section>
+
+    <section class="section section--concrete" id="stack" aria-labelledby="stack-titulo">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title" id="stack-titulo">Stack tecnológico</h2>
+          <p class="section__kicker">// mi equipo de trabajo</p>
+        </header>
+        <p class="section__lead">Organizado por área. Cada tecnología está respaldada por al menos un proyecto.</p>
+        <div class="skills">
+          <article class="skill-card">
+            <h3 class="skill-card__title"><span class="skill-card__icon" aria-hidden="true">{ }</span>Lenguajes</h3>
+            <ul class="chips"><li>Python</li><li>Java</li><li>SQL</li><li>Bash</li><li>JavaScript (básico)</li></ul>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-card__title"><span class="skill-card__icon" aria-hidden="true">API</span>Backend y APIs</h3>
+            <ul class="chips"><li>Flask</li><li>SQLAlchemy</li><li>APIs REST</li><li>JWT</li><li>JDBC</li><li>Swagger / OpenAPI</li></ul>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-card__title"><span class="skill-card__icon" aria-hidden="true">DB</span>Bases de datos</h3>
+            <ul class="chips"><li>PostgreSQL</li><li>MySQL</li><li>SQLite</li><li>Modelado E-R</li><li>Normalización</li></ul>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-card__title"><span class="skill-card__icon" aria-hidden="true">⌥</span>Herramientas</h3>
+            <ul class="chips"><li>Git</li><li>GitHub</li><li>Linux</li><li>Postman</li><li>VS Code</li><li>IntelliJ IDEA</li></ul>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-card__title"><span class="skill-card__icon" aria-hidden="true">↗</span>Estoy aprendiendo</h3>
+            <ul class="chips"><li>Spring Boot</li><li>Docker</li><li>GitHub Actions</li><li>AWS</li></ul>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-card__title"><span class="skill-card__icon" aria-hidden="true">Aa</span>Idiomas</h3>
+            <ul class="chips"><li>Español (nativo)</li><li>Inglés (B1)</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--brick" id="trayectoria" aria-labelledby="trayectoria-titulo">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title" id="trayectoria-titulo">Trayectoria y formación</h2>
+          <p class="section__kicker">// la ruta</p>
+        </header>
+        <p class="section__lead">Me interesa cómo se guardan los datos, cómo se comunican los sistemas y cómo lograr que todo funcione de forma rápida y segura. Fuera del código juego ajedrez y fútbol.</p>
+
+        <ul class="stats" aria-label="Datos rápidos">
+          <li><strong>7.º</strong><span>semestre de 9</span></li>
+          <li><strong>3</strong><span>certificaciones en línea</span></li>
+          <li><strong>3.er</strong><span>lugar en el Concurso de Programación ITESI 2025</span></li>
+        </ul>
+
+        <div class="journey">
+          <div class="journey__col">
+            <h3 class="journey__title">Experiencia</h3>
+            <ol class="timeline">
+              <li class="timeline__item">
+                <p class="timeline__when">03/2026 – 06/2026</p>
+                <h4>Desarrollador freelance</h4>
+                <p class="timeline__where">Papelería «La Pluma» · Irapuato</p>
+                <ul class="timeline__list">
+                  <li>Sistema de punto de venta e inventario con Flask y MySQL.</li>
+                </ul>
+              </li>
+              <li class="timeline__item">
+                <p class="timeline__when">01/2026 – 07/2026</p>
+                <h4>Servicio social</h4>
+                <p class="timeline__where">Centro de Cómputo · ITESI</p>
+                <ul class="timeline__list">
+                  <li>Automaticé con Python el inventario de 120 equipos y di soporte a los laboratorios.</li>
+                </ul>
+              </li>
+            </ol>
+
+            <h3 class="journey__title">Concursos y eventos</h3>
+            <ol class="timeline">
+              <li class="timeline__item">
+                <p class="timeline__when">2026</p>
+                <h4>InnovaTecNM 2026 · etapa local</h4>
+                <p class="timeline__where">Participante con StockAPI</p>
+              </li>
+              <li class="timeline__item">
+                <p class="timeline__when">2026</p>
+                <h4>Feria de Proyectos Tecnológicos ITESI</h4>
+                <p class="timeline__where">Exposición de StockAPI</p>
+              </li>
+              <li class="timeline__item">
+                <p class="timeline__when">2025</p>
+                <h4>Concurso de Programación ITESI</h4>
+                <p class="timeline__where">3.er lugar · equipo de 3</p>
+              </li>
+            </ol>
+          </div>
+
+          <div class="journey__col">
+            <h3 class="journey__title">Formación</h3>
+            <ol class="timeline">
+              <li class="timeline__item">
+                <p class="timeline__when">08/2023 – 12/2027</p>
+                <h4>Ingeniería en Sistemas Computacionales</h4>
+                <p class="timeline__where">Instituto Tecnológico Superior de Irapuato (ITESI) · Promedio 89</p>
+              </li>
+            </ol>
+
+            <h3 class="journey__title">Certificaciones</h3>
+            <ol class="timeline">
+              <li class="timeline__item">
+                <p class="timeline__when">2026</p>
+                <h4>Docker para desarrolladores</h4>
+                <p class="timeline__where">Udemy</p>
+              </li>
+              <li class="timeline__item">
+                <p class="timeline__when">2025</p>
+                <h4>Bases de datos con SQL</h4>
+                <p class="timeline__where">Platzi</p>
+              </li>
+              <li class="timeline__item">
+                <p class="timeline__when">2024</p>
+                <h4>Python para todos</h4>
+                <p class="timeline__where">Coursera</p>
+              </li>
+            </ol>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--concrete" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="container contact">
+        <div class="contact__info">
+          <header class="section__head">
+            <h2 class="section__title" id="contacto-titulo">Contacto</h2>
+            <p class="section__kicker">// hablemos</p>
+          </header>
+          <p class="section__lead">¿Tienes una vacante o un proyecto? Escríbeme y te respondo en menos de 48 horas. Irapuato, Guanajuato · presencial en el Bajío o remoto.</p>
+          <ul class="contact__links">
+            <li>
+              <a class="contact__link" href="mailto:munix248@gmail.com">
+                <span class="contact__icon" aria-hidden="true">@</span>
+                <span><strong>Correo</strong>munix248@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact__link" href="https://github.com/munix248-gif" target="_blank" rel="noopener noreferrer">
+                <span class="contact__icon" aria-hidden="true">GH</span>
+                <span><strong>GitHub</strong>github.com/munix248-gif</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact__link" href="../docs/CV_Muniz_Carlos.pdf" download>
+                <span class="contact__icon" aria-hidden="true">CV</span>
+                <span><strong>Currículum</strong>Descargar PDF</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" id="form-contacto" action="mailto:munix248@gmail.com" method="post" enctype="text/plain" novalidate>
+          <div class="form__field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required minlength="2" aria-describedby="nombre-error">
+            <p class="form__error" id="nombre-error"></p>
+          </div>
+          <div class="form__field">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" required aria-describedby="correo-error">
+            <p class="form__error" id="correo-error"></p>
+          </div>
+          <div class="form__field">
+            <label for="asunto">Asunto <span class="form__optional">(opcional)</span></label>
+            <input id="asunto" name="asunto" type="text" maxlength="120">
+          </div>
+          <div class="form__field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required minlength="20" maxlength="2000" aria-describedby="mensaje-error mensaje-contador"></textarea>
+            <p class="form__hint" id="mensaje-contador">0 / 2000</p>
+            <p class="form__error" id="mensaje-error"></p>
+          </div>
+          <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+          <p class="form__status" id="form-estado" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="anio">2026</span> Carlos Muñiz · Irapuato, Gto.</p>
+  </footer>
+</body>
+</html>
