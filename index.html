@@ -148,6 +148,85 @@
           </div>
           </article>
         </div>
+
+        <!-- Vistas detalladas de los proyectos -->
+        <dialog class="modal" id="modal-brazo" aria-labelledby="modal-brazo-titulo">
+          <article class="modal__inner">
+            <header class="modal__head">
+              <p class="project__meta">Proyecto escolar · ITESI · 2026</p>
+              <h3 class="modal__title" id="modal-brazo-titulo">Brazo robótico con Bluetooth</h3>
+              <button class="modal__close" type="button" data-close aria-label="Cerrar detalles">✕</button>
+            </header>
+            <p class="modal__role">Mi rol: armé el brazo, programé el microcontrolador PIC y desarrollé el simulador en Python.</p>
+            <figure class="modal__figure">
+              <img src="assets/img/proyectos/brazo-simulador-640.webp"
+                   srcset="assets/img/proyectos/brazo-simulador-640.webp 640w, assets/img/proyectos/brazo-simulador-1280.webp 1280w"
+                   sizes="(min-width: 768px) 720px, 100vw"
+                   width="1280" height="720" loading="lazy" decoding="async"
+                   alt="Simulador KINEMATIC: tabla de parámetros Denavit-Hartenberg de 6 eslabones, controles deslizantes para cada articulación y el modelo 3D del brazo.">
+              <figcaption>Simulador de cinemática directa e inversa</figcaption>
+            </figure>
+            <section class="modal__block">
+              <h4>Arquitectura</h4>
+              <ol class="arch"><li><strong>Simulador Python</strong><span>Cinemática directa e inversa</span></li><li><strong>Bluetooth HC-05</strong><span>Enlace serial inalámbrico</span></li><li><strong>PIC16F877A</strong><span>Firmware en C (CCS)</span></li><li><strong>Servomotores</strong><span>4 articulaciones + pinza</span></li></ol>
+              <p>El simulador modela el brazo con la convención Denavit-Hartenberg modificada (Craig) y matrices homogéneas: a partir de los ángulos de cada articulación calcula la posición final y la matriz de rotación de la pinza, y dibuja el modelo en 3D. Los ángulos se convierten al rango de cada servomotor y viajan por Bluetooth al PIC, que mueve el brazo real.</p>
+            </section>
+            <section class="modal__block">
+              <h4>Retos técnicos superados</h4>
+              <ul class="checklist"><li><strong>El modelo y el brazo no son iguales.</strong> El simulador trabaja con 6 grados de libertad y el brazo real tiene 4 articulaciones y una pinza, así que cada ángulo del modelo se traduce al servomotor que le corresponde y las articulaciones que no existen quedan solo en el modelo.</li><li><strong>Control sin cables.</strong> Programé el PIC16F877A para recibir los comandos del módulo HC-05 y mover cada servomotor según la orden recibida.</li><li><strong>Repetir tareas.</strong> El simulador tiene modos para grabar una secuencia de movimientos y repetirla, y un modo automático para tareas como llevar piezas de un punto a otro.</li><li><strong>Ver antes de mover.</strong> Calcular y dibujar cada posición antes de enviarla evita mandar al brazo a un punto que no puede alcanzar.</li></ul>
+            </section>
+            <section class="modal__block">
+              <h4>Resultados</h4>
+              <ul class="metrics"><li><strong>6 GDL</strong><span>en el simulador</span></li><li><strong>5</strong><span>servomotores en el brazo real</span></li><li><strong>5</strong><span>modos en el simulador</span></li><li><strong>0</strong><span>cables entre PC y brazo</span></li></ul>
+            </section>
+          </article>
+        </dialog>
+        <dialog class="modal" id="modal-casino" aria-labelledby="modal-casino-titulo">
+          <article class="modal__inner">
+            <header class="modal__head">
+              <p class="project__meta">Proyecto académico · Equipo 08</p>
+              <h3 class="modal__title" id="modal-casino-titulo">Casino Online</h3>
+              <button class="modal__close" type="button" data-close aria-label="Cerrar detalles">✕</button>
+            </header>
+            <p class="modal__role">Proyecto en equipo (Equipo 08) de la organización Casino-Yeah.</p>
+            <section class="modal__block">
+              <h4>Arquitectura</h4>
+              <ol class="arch"><li><strong>React 19 + Vite</strong><span>Interfaz del jugador y del admin</span></li><li><strong>Proxy /api</strong><span>Vite en desarrollo</span></li><li><strong>Express</strong><span>API REST con JWT</span></li><li><strong>MySQL</strong><span>Usuarios, apuestas y bitácora</span></li></ol>
+              <p>La API sigue la ruta rutas → controladores → servicios. El motor de física del Billar vive en el backend (shared/billar.js) y el frontend lo importa, así la simulación es la misma en el navegador y en el servidor. Se ejecuta con Docker.</p>
+            </section>
+            <section class="modal__block">
+              <h4>Retos técnicos superados</h4>
+              <ul class="checklist"><li><strong>Que el navegador no decida las apuestas.</strong> La lógica de Blackjack, Póker, Ruleta y Billar corre en el servidor y cada apuesta se registra de forma transaccional.</li><li><strong>Una física de billar que coincida.</strong> El mismo motor se comparte entre el Canvas del frontend y la validación en el backend.</li><li><strong>Seguridad y permisos.</strong> Autenticación con JWT, roles de jugador y administrador, validación con express-validator y cabeceras seguras con Helmet.</li><li><strong>Reglas claras.</strong> Las reglas de negocio se concentran en un solo archivo de configuración.</li></ul>
+            </section>
+            <section class="modal__block">
+              <h4>Resultados</h4>
+              <ul class="metrics"><li><strong>25</strong><span>endpoints documentados en OpenAPI</span></li><li><strong>101</strong><span>pruebas con Jest y Supertest</span></li><li><strong>4</strong><span>juegos</span></li><li><strong>PDF/CSV</strong><span>reportes del administrador</span></li></ul>
+            </section>
+          </article>
+        </dialog>
+        <dialog class="modal" id="modal-monitor" aria-labelledby="modal-monitor-titulo">
+          <article class="modal__inner">
+            <header class="modal__head">
+              <p class="project__meta">Proyecto académico</p>
+              <h3 class="modal__title" id="modal-monitor-titulo">Monitor de recursos</h3>
+              <button class="modal__close" type="button" data-close aria-label="Cerrar detalles">✕</button>
+            </header>
+            <p class="modal__role">Frontend y backend en dos repositorios de mi cuenta de GitHub.</p>
+            <section class="modal__block">
+              <h4>Arquitectura</h4>
+              <ol class="arch"><li><strong>React 19</strong><span>Tabla y gráficas en vivo</span></li><li><strong>Servicios PHP</strong><span>Lecturas, rangos y usuarios</span></li><li><strong>Script Python</strong><span>psutil + NVML</span></li><li><strong>MySQL</strong><span>Historial y roles</span></li></ol>
+              <p>Cada segundo el frontend consulta al backend en PHP, que ejecuta un script de Python para leer CPU, memoria, disco y GPU y responde en JSON. Con el interruptor «Insertar» activo, cada lectura se guarda con fecha y hora para consultarla después.</p>
+            </section>
+            <section class="modal__block">
+              <h4>Retos técnicos superados</h4>
+              <ul class="checklist"><li><strong>Leer la GPU.</strong> psutil no mide la tarjeta gráfica, así que el uso de la GPU NVIDIA se obtiene con la biblioteca NVML.</li><li><strong>Consultar el pasado.</strong> Un servicio filtra las lecturas entre dos fechas con consultas preparadas y las devuelve en orden para graficarlas.</li><li><strong>Usuarios seguros.</strong> Registro e inicio de sesión con contraseñas cifradas con bcrypt y roles guardados en la base de datos.</li><li><strong>Reportes.</strong> El usuario exporta un PDF con sus datos, el rango consultado y la gráfica capturada con html2canvas.</li></ul>
+            </section>
+            <section class="modal__block">
+              <h4>Resultados</h4>
+              <ul class="metrics"><li><strong>4</strong><span>recursos monitoreados</span></li><li><strong>1 s</strong><span>entre lecturas</span></li><li><strong>3</strong><span>tablas en MySQL</span></li><li><strong>PDF</strong><span>reporte por sesión</span></li></ul>
+            </section>
+          </article>
+        </dialog>
       </div>
     </section>
   </main>

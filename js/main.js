@@ -21,6 +21,21 @@ menu.querySelectorAll('a').forEach((enlace) => {
 /* ---------- Año del pie de página ---------- */
 document.getElementById('anio').textContent = new Date().getFullYear();
 
+/* ---------- Modales de detalle de proyecto ---------- */
+document.querySelectorAll('[data-open]').forEach((boton) => {
+  const modal = document.getElementById(boton.dataset.open);
+  if (!modal) return;
+  boton.addEventListener('click', () => modal.showModal());
+});
+
+document.querySelectorAll('dialog.modal').forEach((modal) => {
+  modal.querySelector('[data-close]').addEventListener('click', () => modal.close());
+  // Cerrar al hacer clic fuera del contenido
+  modal.addEventListener('click', (evento) => {
+    if (evento.target === modal) modal.close();
+  });
+});
+
 /* ---------- Retrato: del boceto de GitHub a la foto ---------- */
 const retrato = document.getElementById('retrato');
 const marco = retrato.querySelector('.portrait__frame');
