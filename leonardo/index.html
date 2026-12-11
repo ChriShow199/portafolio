@@ -1,0 +1,453 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Leonardo Vázquez | Desarrollador Full Stack</title>
+  <meta name="description" content="Portafolio de Leonardo Daniel Vázquez Vega, desarrollador full stack e ingeniero en sistemas en formación (ITESI). APIs, bases de datos, interfaces web y despliegues con Docker.">
+  <meta name="author" content="Leonardo Daniel Vázquez Vega">
+  <meta name="theme-color" content="#2a1446">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="es_MX">
+  <meta property="og:title" content="Leonardo Vázquez | Desarrollador Full Stack">
+  <meta property="og:description" content="APIs, bases de datos, interfaces web y despliegues con Docker, Nginx y Apache.">
+  <meta property="og:image" content="../assets/img/og-leonardo.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="../assets/img/favicon-leonardo.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Anton&family=Permanent+Marker&display=swap">
+  <link rel="stylesheet" href="../css/styles.css">
+  <script src="../js/main.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#contenido">Saltar al contenido</a>
+
+  <header class="site-header">
+    <nav class="nav" aria-label="Navegación principal">
+      <a href="#inicio" class="nav__logo" aria-label="Inicio">LV</a>
+      <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
+      <ul class="nav__menu" id="menu">
+        <li><a href="../" class="nav__team">← Equipo</a></li>
+        <li><a href="#proyectos">Proyectos</a></li>
+        <li><a href="#stack">Stack</a></li>
+        <li><a href="#trayectoria">Trayectoria</a></li>
+        <li><a href="#contacto">Contacto</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main id="contenido">
+    <section class="hero" id="inicio" aria-labelledby="hero-titulo">
+      <div class="hero__sun" aria-hidden="true"></div>
+      <svg class="hero__city" viewBox="0 0 1600 400" preserveAspectRatio="xMidYMax slice" aria-hidden="true" focusable="false">
+        <defs>
+          <symbol id="palmera" viewBox="0 0 90 140">
+            <path d="M46 140 C44 110 42 80 48 46" stroke="#0c0b0a" stroke-width="6" fill="none"/>
+            <path d="M48 46 C30 30 12 34 2 46 C18 38 32 40 48 48Z M48 46 C60 26 78 24 90 32 C74 30 62 36 48 48Z M48 46 C40 22 26 10 12 10 C28 16 38 28 47 47Z M48 46 C56 18 70 8 82 8 C68 16 58 30 49 47Z M48 46 C34 46 22 58 18 72 C28 60 38 52 48 48Z M48 46 C62 48 74 58 78 72 C68 62 58 54 48 48Z" fill="#0c0b0a"/>
+          </symbol>
+        </defs>
+        <path d="M0 400 V289 H82 V110 H153 V129 H213 V246 H288 V247 H388 V183 H440 V273 H518 V154 H613 V300 H665 V266 H767 V118 H820 V294 H884 V180 H933 V116 H1027 V293 H1091 V188 H1190 V240 H1245 V256 H1315 V199 H1374 V188 H1435 V122 H1495 V183 H1574 V209 H1660 V400 Z" fill="#0c0b0a"/>
+        <path d="M9 305h6v9h-6zM43 327h6v9h-6zM26 349h6v9h-6zM9 371h6v9h-6zM91 126h6v9h-6zM108 280h6v9h-6zM108 324h6v9h-6zM108 368h6v9h-6zM162 167h6v9h-6zM196 167h6v9h-6zM196 189h6v9h-6zM179 233h6v9h-6zM179 255h6v9h-6zM179 277h6v9h-6zM196 277h6v9h-6zM196 299h6v9h-6zM196 343h6v9h-6zM222 262h6v9h-6zM256 262h6v9h-6zM239 306h6v9h-6zM256 350h6v9h-6zM222 372h6v9h-6zM239 372h6v9h-6zM365 263h6v9h-6zM314 307h6v9h-6zM314 329h6v9h-6zM414 199h6v9h-6zM397 309h6v9h-6zM466 289h6v9h-6zM500 289h6v9h-6zM449 355h6v9h-6zM449 377h6v9h-6zM483 377h6v9h-6zM561 170h6v9h-6zM595 192h6v9h-6zM544 214h6v9h-6zM544 258h6v9h-6zM561 258h6v9h-6zM595 324h6v9h-6zM578 346h6v9h-6zM725 282h6v9h-6zM725 326h6v9h-6zM742 370h6v9h-6zM793 156h6v9h-6zM776 178h6v9h-6zM776 200h6v9h-6zM793 376h6v9h-6zM829 332h6v9h-6zM829 354h6v9h-6zM863 354h6v9h-6zM829 376h6v9h-6zM893 240h6v9h-6zM893 306h6v9h-6zM942 132h6v9h-6zM993 132h6v9h-6zM1010 132h6v9h-6zM942 154h6v9h-6zM959 154h6v9h-6zM959 176h6v9h-6zM959 198h6v9h-6zM942 220h6v9h-6zM959 220h6v9h-6zM1010 220h6v9h-6zM1010 264h6v9h-6zM959 286h6v9h-6zM959 308h6v9h-6zM993 308h6v9h-6zM1010 330h6v9h-6zM993 374h6v9h-6zM1010 374h6v9h-6zM1053 331h6v9h-6zM1070 375h6v9h-6zM1117 204h6v9h-6zM1100 226h6v9h-6zM1151 226h6v9h-6zM1168 226h6v9h-6zM1134 248h6v9h-6zM1134 292h6v9h-6zM1134 380h6v9h-6zM1216 256h6v9h-6zM1254 294h6v9h-6zM1288 338h6v9h-6zM1254 382h6v9h-6zM1271 382h6v9h-6zM1288 382h6v9h-6zM1341 215h6v9h-6zM1341 325h6v9h-6zM1358 347h6v9h-6zM1383 204h6v9h-6zM1383 248h6v9h-6zM1383 314h6v9h-6zM1478 182h6v9h-6zM1444 226h6v9h-6zM1461 248h6v9h-6zM1461 270h6v9h-6zM1444 314h6v9h-6zM1461 336h6v9h-6zM1478 336h6v9h-6zM1461 358h6v9h-6zM1444 380h6v9h-6zM1461 380h6v9h-6zM1538 375h6v9h-6zM1555 375h6v9h-6zM1617 247h6v9h-6zM1600 291h6v9h-6zM1634 357h6v9h-6zM1583 379h6v9h-6z" fill="#ffcf6b" opacity=".75"/>
+        <use href="#palmera" x="40" y="140" width="160" height="260"/>
+        <use href="#palmera" x="1380" y="170" width="140" height="230"/>
+      </svg>
+      <div class="hero__inner">
+      <figure class="portrait" id="retrato">
+        <button class="portrait__frame" type="button" aria-pressed="false" aria-label="Cambiar entre mi foto y mi dibujo de perfil de GitHub">
+          <img class="portrait__sketch" src="../assets/img/retratos/leonardo-boceto.webp" width="460" height="460" decoding="async"
+               alt="Dibujo a lápiz de mi foto de perfil de GitHub, hecho sobre papel cuadriculado.">
+          <!-- Coloca tu fotografía cuadrada en ../assets/img/retratos/leonardo-foto.webp (mínimo 460 × 460 px) -->
+          <img class="portrait__photo" src="../assets/img/retratos/leonardo-foto.webp" width="460" height="460" decoding="async"
+               alt="Fotografía de Leonardo Daniel Vázquez Vega.">
+          <span class="portrait__scan" aria-hidden="true"></span>
+        </button>
+        <figcaption class="portrait__caption">
+          <a href="https://github.com/iLeoVaz23" target="_blank" rel="noopener noreferrer">@iLeoVaz23</a>
+          <span class="portrait__hint">Toca para cambiar</span>
+        </figcaption>
+      </figure>
+      <div class="hero__content">
+        <p class="hero__tag">Disponible para residencia profesional y prácticas</p>
+        <h1 class="hero__name" id="hero-titulo">Leonardo Daniel <span>Vázquez Vega</span></h1>
+        <p class="hero__role">Desarrollador Full Stack · Ingeniería en Sistemas Computacionales</p>
+        <p class="hero__value">Construyo APIs, bases de datos e interfaces web, y las dejo desplegadas y seguras con Docker, Nginx y Apache.</p>
+        <div class="hero__actions">
+          <a class="btn btn--primary" href="../docs/CV_Vazquez_Vega_Leonardo_Daniel.pdf" download>Descargar CV (PDF)</a>
+          <a class="btn btn--light" href="#contacto">Contactar</a>
+          <a class="btn btn--dark" href="https://github.com/iLeoVaz23" target="_blank" rel="noopener noreferrer">GitHub</a>
+        </div>
+      </div>
+      </div>
+    </section>
+
+    <section class="section section--brick" id="proyectos" aria-labelledby="proyectos-titulo">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title" id="proyectos-titulo">Proyectos</h2>
+          <p class="section__kicker">// misiones</p>
+        </header>
+        <p class="section__lead">Proyectos reales y académicos de las cuatro organizaciones de GitHub en las que participo.</p>
+        <div class="projects">
+          <article class="project" aria-labelledby="p-sgcpe">
+          <figure class="project__media">
+            <img src="../assets/img/proyectos/sgcpe-640.webp"
+                 srcset="../assets/img/proyectos/sgcpe-640.webp 640w, ../assets/img/proyectos/sgcpe-1280.webp 1280w"
+                 sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
+                 width="1280" height="720" loading="lazy" decoding="async"
+                 alt="Ilustración de SGCPE: un celular escanea el código QR de una laptop y el panel del almacén muestra los préstamos activos con su estado.">
+            <figcaption>Ilustración de la interfaz</figcaption>
+          </figure>
+          <div class="project__body">
+            <p class="project__meta"><span class="project__num">01</span> Proyecto institucional · ITESI</p>
+            <h3 class="project__title" id="p-sgcpe">SGCPE — Préstamo de equipos con QR</h3>
+            <p class="project__problem">El préstamo de equipo del ITESI se registraba a mano y dependía de que alguien atendiera el almacén. SGCPE lo vuelve autoservicio: el estudiante o docente escanea la etiqueta QR con su celular y confirma; el almacén solo revisa la devolución.</p>
+            <ul class="badges" aria-label="Stack tecnológico"><li>React 18</li><li>Vite</li><li>PHP 8.2</li><li>MariaDB</li><li>Nginx</li><li>Docker Compose</li><li>OpenAPI</li></ul>
+            <div class="project__links">
+              <button class="btn btn--primary btn--sm" type="button" data-open="modal-sgcpe">Ver detalles</button>
+              <span class="link link--off" title="Repositorio privado de la organización Los-galacticos-de-PISTESI">Repositorio privado</span>
+              <!-- Al hacerlo público: <a class="link" href="https://github.com/Los-galacticos-de-PISTESI/sgcpe" target="_blank" rel="noopener noreferrer">Repositorio</a> -->
+            </div>
+          </div>
+          </article>
+          <article class="project" aria-labelledby="p-workflow">
+          <figure class="project__media">
+            <img src="../assets/img/proyectos/workflow-designer-640.webp"
+                 srcset="../assets/img/proyectos/workflow-designer-640.webp 640w, ../assets/img/proyectos/workflow-designer-1280.webp 1280w"
+                 sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
+                 width="1280" height="720" loading="lazy" decoding="async"
+                 alt="Diagrama de los servicios de Workflow Designer: frontend en React, proxy Nginx/Apache, backend en PHP, motor en Python, servicios de contenedores y MariaDB.">
+            <figcaption>Diagrama de servicios</figcaption>
+          </figure>
+          <div class="project__body">
+            <p class="project__meta"><span class="project__num">02</span> WardLab · Infraestructura y despliegue</p>
+            <h3 class="project__title" id="p-workflow">Workflow Designer</h3>
+            <p class="project__problem">Plataforma web para diseñar y ejecutar flujos de trabajo. Necesitaba integrar sus servicios de contenedores en un solo despliegue y cerrar huecos de seguridad del servidor web.</p>
+            <ul class="badges" aria-label="Stack tecnológico"><li>Docker Compose</li><li>Nginx</li><li>Apache</li><li>PHP</li><li>Python</li><li>React</li><li>MariaDB</li><li>Git</li></ul>
+            <div class="project__links">
+              <button class="btn btn--primary btn--sm" type="button" data-open="modal-workflow">Ver detalles</button>
+              <span class="link link--off" title="Repositorio privado de la organización WardLab1-0">Repositorio privado</span>
+            </div>
+          </div>
+          </article>
+          <article class="project" aria-labelledby="p-casino">
+          <figure class="project__media">
+            <img src="../assets/img/proyectos/casino-online-640.webp"
+                 srcset="../assets/img/proyectos/casino-online-640.webp 640w, ../assets/img/proyectos/casino-online-1280.webp 1280w"
+                 sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
+                 width="1280" height="720" loading="lazy" decoding="async"
+                 alt="Captura del lobby de Casino Online con las tarjetas de Billar, Blackjack, Póker y Ruleta, y el saldo de créditos del jugador.">
+            <figcaption>Captura real con datos de prueba</figcaption>
+          </figure>
+          <div class="project__body">
+            <p class="project__meta"><span class="project__num">03</span> Proyecto académico · Equipo 08</p>
+            <h3 class="project__title" id="p-casino">Casino Online</h3>
+            <p class="project__problem">Casino web con créditos virtuales: 4 juegos (Blackjack, Póker, Ruleta y Billar), billetera e historial para el jugador, y un panel para que el administrador gestione usuarios, apuestas y reportes.</p>
+            <ul class="badges" aria-label="Stack tecnológico"><li>React 19</li><li>Vite</li><li>Tailwind CSS</li><li>Node.js</li><li>Express</li><li>MySQL</li><li>JWT</li><li>Jest</li></ul>
+            <div class="project__links">
+              <button class="btn btn--primary btn--sm" type="button" data-open="modal-casino">Ver detalles</button>
+              <a class="link" href="https://github.com/Casino-Yeah/frontend" target="_blank" rel="noopener noreferrer">Repo frontend</a>
+              <a class="link" href="https://github.com/Casino-Yeah/backend" target="_blank" rel="noopener noreferrer">Repo backend</a>
+            </div>
+          </div>
+          </article>
+          <article class="project" aria-labelledby="p-comanda">
+          <figure class="project__media">
+            <img src="../assets/img/proyectos/lapapucomanda-640.webp"
+                 srcset="../assets/img/proyectos/lapapucomanda-640.webp 640w, ../assets/img/proyectos/lapapucomanda-1280.webp 1280w"
+                 sizes="(min-width: 1024px) 540px, (min-width: 768px) 50vw, 100vw"
+                 width="1280" height="720" loading="lazy" decoding="async"
+                 alt="Ilustración de LaPapuComanda: menú lateral, métricas del turno y la vista de mesas con su estado (libre, ocupada o esperando cuenta).">
+            <figcaption>Ilustración de la interfaz</figcaption>
+          </figure>
+          <div class="project__body">
+            <p class="project__meta"><span class="project__num">04</span> Proyecto propio · Owner de la organización</p>
+            <h3 class="project__title" id="p-comanda">LaPapuComanda</h3>
+            <p class="project__problem">En un restaurante las comandas en papel se pierden entre mesa y cocina. LaPapuComanda organiza mesas, comandas, cocina y pedidos en una sola interfaz.</p>
+            <ul class="badges" aria-label="Stack tecnológico"><li>React 19</li><li>Vite</li><li>CSS Modules</li><li>Docker</li></ul>
+            <div class="project__links">
+              <button class="btn btn--primary btn--sm" type="button" data-open="modal-comanda">Ver detalles</button>
+              <span class="link link--off" title="Repositorio privado de la organización LaPapuComanda">Repositorio privado</span>
+            </div>
+          </div>
+          </article>
+        </div>
+
+        <!-- Vistas detalladas de los proyectos -->
+        <dialog class="modal" id="modal-sgcpe" aria-labelledby="modal-sgcpe-titulo">
+          <article class="modal__inner">
+            <header class="modal__head">
+              <p class="project__meta">Proyecto institucional · ITESI</p>
+              <h3 class="modal__title" id="modal-sgcpe-titulo">SGCPE — Préstamo de equipos con QR</h3>
+              <button class="modal__close" type="button" data-close aria-label="Cerrar detalles">✕</button>
+            </header>
+            <p class="modal__role">Proyecto en equipo de la organización Los-galacticos-de-PISTESI.</p>
+            <section class="modal__block">
+              <h4>Arquitectura</h4>
+              <ol class="arch"><li><strong>Celular / navegador</strong><span>Escanea el QR</span></li><li><strong>Nginx</strong><span>HTTPS y proxy inverso</span></li><li><strong>React 18 + PHP 8.2</strong><span>Interfaz y API por capas</span></li><li><strong>MariaDB 10.11</strong><span>Equipos y préstamos</span></li></ol>
+              <p>La API está hecha en PHP nativo sin framework, organizada en capas (Middleware → Controllers → Services → Repositories), y su contrato está documentado en OpenAPI 3.0.3. Todo corre en Docker Compose con la zona horaria America/Mexico_City.</p>
+            </section>
+            <section class="modal__block">
+              <h4>Retos técnicos superados</h4>
+              <ul class="checklist"><li><strong>La cámara del celular solo funciona con HTTPS.</strong> Se montó una autoridad certificadora local con mkcert y un script que genera el certificado para la IP de la red, así los celulares conectados a la misma Wi-Fi pueden escanear.</li><li><strong>Cualquiera debía poder instalarlo.</strong> Un script deja el sistema listo, crea el primer superadministrador con una contraseña temporal y obliga a cambiarla en el primer acceso.</li><li><strong>Pruebas que siempre den lo mismo.</strong> Un entorno aislado con reloj fijo corre las pruebas unitarias y de integración (PHPUnit), de frontend (Vitest), de extremo a extremo (Playwright), de rendimiento, de contrato y el escaneo de seguridad con OWASP ZAP.</li><li><strong>No perder datos.</strong> Scripts de respaldo y restauración generan copias comprimidas de la base de datos con fecha y hora.</li></ul>
+            </section>
+            <section class="modal__block">
+              <h4>Resultados</h4>
+              <ul class="metrics"><li><strong>v1.1</strong><span>versión entregada</span></li><li><strong>5 min</strong><span>instalación con un script</span></li><li><strong>6</strong><span>tipos de pruebas automatizadas</span></li><li><strong>OpenAPI</strong><span>contrato de la API</span></li></ul>
+            </section>
+          </article>
+        </dialog>
+        <dialog class="modal" id="modal-workflow" aria-labelledby="modal-workflow-titulo">
+          <article class="modal__inner">
+            <header class="modal__head">
+              <p class="project__meta">WardLab · Infraestructura y despliegue</p>
+              <h3 class="modal__title" id="modal-workflow-titulo">Workflow Designer</h3>
+              <button class="modal__close" type="button" data-close aria-label="Cerrar detalles">✕</button>
+            </header>
+            <p class="modal__role">Mi rol: colaborador de infraestructura y despliegue en un equipo de 5 personas.</p>
+            <section class="modal__block">
+              <h4>Arquitectura</h4>
+              <ol class="arch"><li><strong>Frontend</strong><span>React</span></li><li><strong>Nginx / Apache</strong><span>Proxy y seguridad</span></li><li><strong>Backend</strong><span>PHP + motor en Python</span></li><li><strong>MariaDB</strong><span>Datos de los flujos</span></li></ol>
+              <p>Además del frontend y el backend, la plataforma incluye servicios para construir, inspeccionar y distribuir imágenes de contenedor. Todos se levantan juntos con Docker Compose.</p>
+            </section>
+            <section class="modal__block">
+              <h4>Retos técnicos superados</h4>
+              <ul class="checklist"><li><strong>Servicios sueltos.</strong> Integré en Docker Compose los servicios de inspección y distribución de imágenes de contenedor, para que se levanten junto con el resto de la plataforma.</li><li><strong>Servidor web expuesto.</strong> Endurecí Apache y Nginx: desactivé el listado de directorios, bloqueé el acceso a archivos ocultos y a los metadatos de Git, y limité el backend a sus endpoints PHP.</li><li><strong>Imágenes que no construían.</strong> Corregí dependencias de PHP y Python en las imágenes Docker del backend.</li><li><strong>Entornos distintos en cada equipo.</strong> Documenté la configuración del entorno en el archivo de variables (.env).</li></ul>
+            </section>
+            <section class="modal__block">
+              <h4>Resultados</h4>
+              <ul class="metrics"><li><strong>5</strong><span>colaboradores en el equipo</span></li><li><strong>4</strong><span>reglas de endurecimiento del servidor</span></li><li><strong>40</strong><span>repositorios en la organización</span></li><li><strong>1</strong><span>despliegue con Docker Compose</span></li></ul>
+            </section>
+          </article>
+        </dialog>
+        <dialog class="modal" id="modal-casino" aria-labelledby="modal-casino-titulo">
+          <article class="modal__inner">
+            <header class="modal__head">
+              <p class="project__meta">Proyecto académico · Equipo 08</p>
+              <h3 class="modal__title" id="modal-casino-titulo">Casino Online</h3>
+              <button class="modal__close" type="button" data-close aria-label="Cerrar detalles">✕</button>
+            </header>
+            <p class="modal__role">Proyecto en equipo (Equipo 08) de la organización Casino-Yeah.</p>
+            <section class="modal__block">
+              <h4>Arquitectura</h4>
+              <ol class="arch"><li><strong>React 19 + Vite</strong><span>Interfaz del jugador y del admin</span></li><li><strong>Proxy /api</strong><span>Vite en desarrollo</span></li><li><strong>Express</strong><span>API REST con JWT</span></li><li><strong>MySQL</strong><span>Usuarios, apuestas y bitácora</span></li></ol>
+              <p>La API sigue la ruta rutas → controladores → servicios. El motor de física del Billar vive en el backend (shared/billar.js) y el frontend lo importa, así la simulación es la misma en el navegador y en el servidor. Se ejecuta con Docker desde el repositorio casino_containers.</p>
+            </section>
+            <section class="modal__block">
+              <h4>Retos técnicos superados</h4>
+              <ul class="checklist"><li><strong>Que el navegador no decida las apuestas.</strong> La lógica de Blackjack, Póker, Ruleta y Billar corre en el servidor y cada apuesta se registra de forma transaccional.</li><li><strong>Una física de billar que coincida.</strong> El mismo motor se comparte entre el Canvas del frontend y la validación en el backend.</li><li><strong>Seguridad y permisos.</strong> Autenticación con JWT, roles de jugador y administrador, validación con express-validator y cabeceras seguras con Helmet.</li><li><strong>Reglas claras.</strong> Las 7 reglas de negocio (RN-01 a RN-07) se concentran en un solo archivo de configuración.</li></ul>
+            </section>
+            <section class="modal__block">
+              <h4>Resultados</h4>
+              <ul class="metrics"><li><strong>25</strong><span>endpoints documentados</span></li><li><strong>101</strong><span>pruebas con Jest y Supertest</span></li><li><strong>4</strong><span>juegos</span></li><li><strong>PDF/CSV</strong><span>reportes del administrador</span></li></ul>
+            </section>
+          </article>
+        </dialog>
+        <dialog class="modal" id="modal-comanda" aria-labelledby="modal-comanda-titulo">
+          <article class="modal__inner">
+            <header class="modal__head">
+              <p class="project__meta">Proyecto propio · Owner de la organización</p>
+              <h3 class="modal__title" id="modal-comanda-titulo">LaPapuComanda</h3>
+              <button class="modal__close" type="button" data-close aria-label="Cerrar detalles">✕</button>
+            </header>
+            <p class="modal__role">Organización propia con tres repositorios: Frontend, Backend y Docker. En desarrollo.</p>
+            <section class="modal__block">
+              <h4>Arquitectura</h4>
+              <ol class="arch"><li><strong>App.jsx</strong><span>Elige la pantalla</span></li><li><strong>Containers</strong><span>10 pantallas</span></li><li><strong>Componentes</strong><span>16 piezas reutilizables</span></li><li><strong>Hooks</strong><span>Datos de ejemplo → API</span></li></ol>
+              <p>Cada componente vive en su carpeta con su .jsx y su .module.css. Los datos pasan por hooks (useProductos, useMesas, usePedidos, useComanda, useSesion) que hoy leen datos de ejemplo.</p>
+            </section>
+            <section class="modal__block">
+              <h4>Retos técnicos superados</h4>
+              <ul class="checklist"><li><strong>Avanzar sin esperar al backend.</strong> Cada hook ya devuelve la forma final { datos, cargando, error }. Al conectar la API solo cambia el hook, no la interfaz.</li><li><strong>Diez pantallas con el mismo estilo.</strong> Componentes reutilizables y estilos aislados con CSS Modules, con variables y animaciones globales.</li><li><strong>Código ordenado.</strong> Lint con oxlint y una estructura de carpetas fija por vista.</li></ul>
+            </section>
+            <section class="modal__block">
+              <h4>Resultados</h4>
+              <ul class="metrics"><li><strong>10</strong><span>pantallas</span></li><li><strong>16</strong><span>componentes reutilizables</span></li><li><strong>5</strong><span>hooks de datos</span></li><li><strong>3</strong><span>repositorios</span></li></ul>
+            </section>
+          </article>
+        </dialog>
+      </div>
+    </section>
+
+    <section class="section section--concrete" id="stack" aria-labelledby="stack-titulo">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title" id="stack-titulo">Stack tecnológico</h2>
+          <p class="section__kicker">// mi equipo de trabajo</p>
+        </header>
+        <p class="section__lead">Las herramientas que uso en mis proyectos, agrupadas por área.</p>
+        <div class="skills">
+          <article class="skill-card">
+            <h3 class="skill-card__title"><span class="skill-card__icon" aria-hidden="true">{ }</span>Lenguajes</h3>
+            <ul class="chips"><li>PHP</li><li>Python</li><li>JavaScript</li><li>SQL</li><li>HTML5</li><li>CSS3</li></ul>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-card__title"><span class="skill-card__icon" aria-hidden="true">&lt;/&gt;</span>Desarrollo web</h3>
+            <ul class="chips"><li>React</li><li>Vite</li><li>Tailwind CSS</li><li>CSS Modules</li><li>Node.js</li><li>Express</li><li>APIs REST</li><li>OpenAPI</li></ul>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-card__title"><span class="skill-card__icon" aria-hidden="true">DB</span>Bases de datos</h3>
+            <ul class="chips"><li>MariaDB</li><li>MySQL</li><li>Diseño de esquemas</li><li>Optimización de consultas</li><li>Integración de datos</li></ul>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-card__title"><span class="skill-card__icon" aria-hidden="true">⚙</span>Infraestructura y automatización</h3>
+            <ul class="chips"><li>Docker</li><li>Docker Compose</li><li>Nginx</li><li>Apache</li><li>HTTPS y certificados</li><li>Scripts y tareas programadas</li></ul>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-card__title"><span class="skill-card__icon" aria-hidden="true">⌥</span>Herramientas</h3>
+            <ul class="chips"><li>Git</li><li>GitHub</li><li>Trabajo con ramas y organizaciones</li></ul>
+          </article>
+          <article class="skill-card">
+            <h3 class="skill-card__title"><span class="skill-card__icon" aria-hidden="true">Aa</span>Idiomas</h3>
+            <ul class="chips"><li>Español (nativo)</li><li>Inglés (C1)</li></ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--brick" id="trayectoria" aria-labelledby="trayectoria-titulo">
+      <div class="container">
+        <header class="section__head">
+          <h2 class="section__title" id="trayectoria-titulo">Trayectoria y formación</h2>
+          <p class="section__kicker">// la ruta</p>
+        </header>
+
+        <ul class="stats" aria-label="Actividad en GitHub">
+          <li><strong>272</strong><span>contribuciones en GitHub el último año</span></li>
+          <li><strong>4</strong><span>organizaciones de GitHub</span></li>
+          <li><strong>C1</strong><span>nivel de inglés</span></li>
+        </ul>
+
+        <div class="journey">
+          <div class="journey__col">
+            <h3 class="journey__title">Experiencia</h3>
+            <ol class="timeline">
+              <li class="timeline__item">
+                <p class="timeline__when">Remoto</p>
+                <h4>Desarrollador Full Stack</h4>
+                <p class="timeline__where">Remote Tech Group</p>
+                <ul class="timeline__list">
+                  <li>Desarrollé y mantuve servicios backend y APIs con consultas SQL para aplicaciones de negocio.</li>
+                  <li>Construí interfaces web responsivas conectadas a esos servicios, de punta a punta.</li>
+                  <li>Automaticé procesos repetitivos con scripts, tareas programadas e integraciones entre sistemas.</li>
+                  <li>Administré la integración de datos y la conectividad entre servicios.</li>
+                </ul>
+              </li>
+              <li class="timeline__item">
+                <p class="timeline__when">Proyecto en curso</p>
+                <h4>Colaborador de infraestructura y despliegue</h4>
+                <p class="timeline__where">WardLab — Workflow Designer</p>
+                <ul class="timeline__list">
+                  <li>Integración de servicios de contenedores con Docker Compose.</li>
+                  <li>Endurecimiento de seguridad en Apache y Nginx.</li>
+                  <li>Documentación del entorno y corrección de dependencias de PHP y Python.</li>
+                </ul>
+              </li>
+            </ol>
+          </div>
+
+          <div class="journey__col">
+            <h3 class="journey__title">Formación</h3>
+            <ol class="timeline">
+              <li class="timeline__item">
+                <p class="timeline__when">En curso</p>
+                <h4>Ingeniería en Sistemas Computacionales</h4>
+                <p class="timeline__where">Instituto Tecnológico Superior de Irapuato (ITESI)</p>
+              </li>
+            </ol>
+
+            <h3 class="journey__title">Proyectos institucionales</h3>
+            <ol class="timeline">
+              <li class="timeline__item">
+                <p class="timeline__when">ITESI · v1.1</p>
+                <h4>SGCPE — Sistema de Gestión y Control de Préstamo de Equipos</h4>
+                <p class="timeline__where">Proyecto en equipo para el almacén del ITESI</p>
+              </li>
+            </ol>
+
+            <!-- Certificaciones, concursos y ferias de ciencias.
+                 Copia este bloque, quita los comentarios y llénalo con tus datos:
+            <h3 class="journey__title">Certificaciones y concursos</h3>
+            <ol class="timeline">
+              <li class="timeline__item">
+                <p class="timeline__when">Año</p>
+                <h4>Nombre de la certificación o concurso</h4>
+                <p class="timeline__where">Institución · resultado obtenido</p>
+              </li>
+            </ol>
+            -->
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section section--concrete" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="container contact">
+        <div class="contact__info">
+          <header class="section__head">
+            <h2 class="section__title" id="contacto-titulo">Contacto</h2>
+            <p class="section__kicker">// hablemos</p>
+          </header>
+          <p class="section__lead">¿Tienes una vacante, una residencia o un proyecto? Escríbeme y te respondo pronto.</p>
+          <ul class="contact__links">
+            <li>
+              <a class="contact__link" href="mailto:ileovaz050223@gmail.com">
+                <span class="contact__icon" aria-hidden="true">@</span>
+                <span><strong>Correo</strong>ileovaz050223@gmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact__link" href="https://github.com/iLeoVaz23" target="_blank" rel="noopener noreferrer">
+                <span class="contact__icon" aria-hidden="true">GH</span>
+                <span><strong>GitHub</strong>github.com/iLeoVaz23</span>
+              </a>
+            </li>
+            <li>
+              <!-- Reemplaza TU-USUARIO por tu usuario de LinkedIn -->
+              <a class="contact__link" href="https://www.linkedin.com/in/TU-USUARIO" target="_blank" rel="noopener noreferrer">
+                <span class="contact__icon" aria-hidden="true">in</span>
+                <span><strong>LinkedIn</strong>Leonardo Vázquez Vega</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact__link" href="../docs/CV_Vazquez_Vega_Leonardo_Daniel.pdf" download>
+                <span class="contact__icon" aria-hidden="true">CV</span>
+                <span><strong>Currículum</strong>Descargar PDF</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" id="form-contacto" action="mailto:ileovaz050223@gmail.com" method="post" enctype="text/plain" novalidate>
+          <div class="form__field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required minlength="2" aria-describedby="nombre-error">
+            <p class="form__error" id="nombre-error"></p>
+          </div>
+          <div class="form__field">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" required aria-describedby="correo-error">
+            <p class="form__error" id="correo-error"></p>
+          </div>
+          <div class="form__field">
+            <label for="asunto">Asunto <span class="form__optional">(opcional)</span></label>
+            <input id="asunto" name="asunto" type="text" maxlength="120">
+          </div>
+          <div class="form__field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required minlength="20" maxlength="2000" aria-describedby="mensaje-error mensaje-contador"></textarea>
+            <p class="form__hint" id="mensaje-contador">0 / 2000</p>
+            <p class="form__error" id="mensaje-error"></p>
+          </div>
+          <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+          <p class="form__status" id="form-estado" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <p>© <span id="anio">2026</span> Leonardo Daniel Vázquez Vega · Irapuato, Gto.</p>
+  </footer>
+</body>
+</html>
