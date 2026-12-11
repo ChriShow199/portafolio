@@ -36,6 +36,75 @@ document.querySelectorAll('dialog.modal').forEach((modal) => {
   });
 });
 
+/* ---------- Formulario de contacto con validación ---------- */
+const form = document.getElementById('form-contacto');
+const estado = document.getElementById('form-estado');
+const CORREO_DESTINO = 'christo_rivi@hotmail.com';
+const REGEX_CORREO = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
+
+const reglas = {
+  nombre: (v) => {
+    if (!v) return 'Escribe tu nombre.';
+    if (v.length < 2) return 'El nombre debe tener al menos 2 caracteres.';
+    return '';
+  },
+  correo: (v) => {
+    if (!v) return 'Escribe tu correo electrónico.';
+    if (!REGEX_CORREO.test(v)) return 'Revisa el formato del correo (ejemplo: nombre@dominio.com).';
+    return '';
+  },
+  mensaje: (v) => {
+    if (!v) return 'Escribe tu mensaje.';
+    if (v.length < 20) return `El mensaje debe tener al menos 20 caracteres (llevas ${v.length}).`;
+    return '';
+  },
+};
+
+function validarCampo(nombre) {
+  const campo = form.elements[nombre];
+  const error = reglas[nombre](campo.value.trim());
+  campo.setAttribute('aria-invalid', error ? 'true' : 'false');
+  document.getElementById(`${nombre}-error`).textContent = error;
+  return !error;
+}
+
+Object.keys(reglas).forEach((nombre) => {
+  const campo = form.elements[nombre];
+  // Valida al salir del campo y, si ya tenía error, mientras se corrige
+  campo.addEventListener('blur', () => validarCampo(nombre));
+  campo.addEventListener('input', () => {
+    if (campo.getAttribute('aria-invalid') === 'true') validarCampo(nombre);
+  });
+});
+
+const mensaje = form.elements.mensaje;
+const contador = document.getElementById('mensaje-contador');
+mensaje.addEventListener('input', () => {
+  contador.textContent = `${mensaje.value.length} / ${mensaje.maxLength}`;
+});
+
+form.addEventListener('submit', (evento) => {
+  evento.preventDefault();
+  const resultados = Object.keys(reglas).map(validarCampo);
+  if (resultados.includes(false)) {
+    estado.className = 'form__status is-error';
+    estado.textContent = 'Revisa los campos marcados.';
+    form.querySelector('[aria-invalid="true"]').focus();
+    return;
+  }
+
+  // Sitio estático: el mensaje se abre en el cliente de correo del visitante
+  const datos = new FormData(form);
+  const asunto = datos.get('asunto').trim() || `Contacto desde el portafolio — ${datos.get('nombre').trim()}`;
+  const cuerpo = `${datos.get('mensaje').trim()}\n\n${datos.get('nombre').trim()}\n${datos.get('correo').trim()}`;
+  window.location.href = `mailto:${CORREO_DESTINO}?subject=${encodeURIComponent(asunto)}&body=${encodeURIComponent(cuerpo)}`;
+
+  estado.className = 'form__status is-ok';
+  estado.textContent = '¡Listo! Se abrió tu correo con el mensaje. Solo falta enviarlo.';
+  form.reset();
+  contador.textContent = `0 / ${mensaje.maxLength}`;
+});
+
 /* ---------- Retrato: del boceto de GitHub a la foto ---------- */
 const retrato = document.getElementById('retrato');
 const marco = retrato.querySelector('.portrait__frame');

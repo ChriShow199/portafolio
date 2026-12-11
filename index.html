@@ -28,7 +28,7 @@
       <a href="#inicio" class="nav__logo" aria-label="Inicio">CR</a>
       <button class="nav__toggle" type="button" aria-expanded="false" aria-controls="menu">Menú</button>
       <ul class="nav__menu" id="menu">
-        <li><a href="#proyectos">Proyectos</a></li>        <li><a href="#stack">Stack</a></li>        <li><a href="#trayectoria">Trayectoria</a></li>              </ul>
+        <li><a href="#proyectos">Proyectos</a></li>        <li><a href="#stack">Stack</a></li>        <li><a href="#trayectoria">Trayectoria</a></li>        <li><a href="#contacto">Contacto</a></li>      </ul>
     </nav>
   </header>
 
@@ -354,6 +354,63 @@
             </ol>
           </div>
         </div>
+      </div>
+    </section>
+
+    <section class="section section--concrete" id="contacto" aria-labelledby="contacto-titulo">
+      <div class="container contact">
+        <div class="contact__info">
+          <header class="section__head">
+            <h2 class="section__title" id="contacto-titulo">Contacto</h2>
+            <p class="section__kicker">// hablemos</p>
+          </header>
+          <p class="section__lead">¿Tienes una vacante, unas prácticas o un proyecto? Escríbeme y te respondo pronto.</p>
+          <ul class="contact__links">
+            <li>
+              <a class="contact__link" href="mailto:christo_rivi@hotmail.com">
+                <span class="contact__icon" aria-hidden="true">@</span>
+                <span><strong>Correo</strong>christo_rivi@hotmail.com</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact__link" href="https://github.com/ChriShow199" target="_blank" rel="noopener noreferrer">
+                <span class="contact__icon" aria-hidden="true">GH</span>
+                <span><strong>GitHub</strong>github.com/ChriShow199</span>
+              </a>
+            </li>
+            <li>
+              <a class="contact__link" href="docs/CV_Rico_Villafana_Christopher.pdf" download>
+                <span class="contact__icon" aria-hidden="true">CV</span>
+                <span><strong>Currículum</strong>Descargar PDF</span>
+              </a>
+            </li>
+          </ul>
+        </div>
+
+        <form class="form" id="form-contacto" action="mailto:christo_rivi@hotmail.com" method="post" enctype="text/plain" novalidate>
+          <div class="form__field">
+            <label for="nombre">Nombre</label>
+            <input id="nombre" name="nombre" type="text" autocomplete="name" required minlength="2" aria-describedby="nombre-error">
+            <p class="form__error" id="nombre-error"></p>
+          </div>
+          <div class="form__field">
+            <label for="correo">Correo electrónico</label>
+            <input id="correo" name="correo" type="email" autocomplete="email" required aria-describedby="correo-error">
+            <p class="form__error" id="correo-error"></p>
+          </div>
+          <div class="form__field">
+            <label for="asunto">Asunto <span class="form__optional">(opcional)</span></label>
+            <input id="asunto" name="asunto" type="text" maxlength="120">
+          </div>
+          <div class="form__field">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" rows="5" required minlength="20" maxlength="2000" aria-describedby="mensaje-error mensaje-contador"></textarea>
+            <p class="form__hint" id="mensaje-contador">0 / 2000</p>
+            <p class="form__error" id="mensaje-error"></p>
+          </div>
+          <button class="btn btn--primary" type="submit">Enviar mensaje</button>
+          <p class="form__status" id="form-estado" role="status" aria-live="polite"></p>
+        </form>
       </div>
     </section>
   </main>
