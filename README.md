@@ -62,7 +62,7 @@ Vista detallada (modal) del proyecto del brazo robótico:
 ├── assets/
 │   └── img/
 │       ├── proyectos/      Capturas de los proyectos (WebP, 640 y 1280 px)
-│       └── retratos/       Fotos y monogramas de cada integrante
+│       └── retratos/       Fotos e imágenes de GitHub de cada integrante
 ├── docs/
 │   ├── CV_Rico_Villafana_Christopher.pdf
 │   ├── CV_Vazquez_Vega_Leonardo_Daniel.pdf
@@ -72,7 +72,7 @@ Vista detallada (modal) del proyecto del brazo robótico:
 
 ## Foto de perfil
 
-El retrato del inicio de cada portafolio primero muestra un boceto y luego un escáner revela la fotografía. Para Christopher, guarda una foto cuadrada de al menos 460 × 460 px como `assets/img/retratos/christopher-foto.webp`; si el archivo no existe, se queda el monograma.
+El retrato del inicio de cada portafolio primero muestra la imagen de perfil de GitHub y, después de dos segundos, un escáner revela la fotografía. Al tocar el retrato se alterna entre las dos. Las imágenes están en `assets/img/retratos/` (`*-github.webp` o `*-boceto.webp` y `*-foto.webp`).
 
 ## Ejecutar en local
 
